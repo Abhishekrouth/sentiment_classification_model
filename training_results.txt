@@ -1,0 +1,17 @@
+Task: Fine-tune a Sentiment Classification Model
+
+Model: distilbert-base-uncased
+Dataset: imdb (HuggingFace)
+Max Length: 256
+
+Training Parameters:
+    Epochs: 2
+    Batch Size: 16
+    Learning Rate: 5e-5
+    Seed: 42
+
+Evaluation Metrics:
+
+1. accuracy: 0.91208
+2. f1 score: 0.91285
+3. Evaluation Loss: 0.3153
